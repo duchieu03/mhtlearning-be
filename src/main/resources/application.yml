@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: mht-learning
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+payos:
+  client-id:
+  api-key:
+  checksum-key:
+  log-level:
